@@ -2,6 +2,13 @@
 
 A simple React app for managing a packing list for your travels. Built as part of a React learning project.
 
+<img width="1915" height="910" alt="image" src="https://github.com/user-attachments/assets/96bf2c6b-7537-439c-bfad-b488ea4fbc8d" />
+
+<img width="1917" height="907" alt="image" src="https://github.com/user-attachments/assets/49027361-3111-45bf-b140-18a93774d922" />
+
+<img width="1917" height="905" alt="image" src="https://github.com/user-attachments/assets/9fc2e3be-4dfe-47c5-a6cc-5b7ae9f5d285" />
+
+
 
 ## Features
 
